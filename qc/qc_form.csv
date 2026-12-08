@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"20/20 ảnh OMS đã kiểm tra chéo; đã bổ sung 1 trẻ em bị bỏ sót ở d22_wb13.jpg (S3, phát hiện qua overlap P2) và tổng hợp đủ 20 person box (8 child, 12 adult) trong exports/after/oms.xml.",Hoang Si Khiem
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"13/13 child_seat (bao gồm cả ghế trống ở d22_wb06, d22_wb07, d22_wb09, d22_wb16, d22_wb17, d22_wb20) đã có box và gán đúng vị trí ghế S3/S5 trong exports/after/oms.xml.",Hoang Si Khiem
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Áp dụng zoe_rear_v1 (trái ảnh=S3, giữa=S4, phải ảnh=S5); đã sửa 18 lỗi đảo ghế S3/S5/S4 trên d22_wb11..d22_wb20; các trường hợp trùng ghế đều là person ngồi trong child_seat (d22_wb04,05,08,13,15,17,18,20).",Hoang Si Khiem
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"Đã sửa d22_wb15.jpg (S5: adult -> child) và bật can_review=true cho toàn bộ 8/8 box child (d22_wb04,05,08,13,15,17,18,20); reports/after/issues.csv còn 0 R_CHILD_REVIEW_FLAG.",Hoang Si Khiem
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Đã kiểm tra dây đai toàn bộ 20 person box; sửa d22_wb15.jpg (S5: unknown -> not_fastened) khớp bằng chứng nhìn thấy trong ảnh.",Hoang Si Khiem
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"7/7 item box (d22_wb10,12,13,16,19) đều là vật thể đặt trên ghế (túi/hộp/ba lô) đủ cỡ, không gán nhầm bộ phận nội thất xe.",Hoang Si Khiem
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Box ôm sát phần nhìn thấy của đối tượng; 10/10 skeleton trên 8 ảnh pose khớp ghế với person box và đã sửa lỗi E_POSE_GEOM điểm 16 ngoài khung ở d22_wb08.jpg (outside=1).",Hoang Si Khiem
+8,Đã lưu và export XML đủ thuộc tính?,yes,"exports/before/{oms,pose}.xml và exports/after/{oms,pose}.xml đã loại bỏ <meta> bằng oms_lab strip-metadata; oms_lab check bản after đạt 0 ERROR (40 boxes, 10 poses).",Hoang Si Khiem

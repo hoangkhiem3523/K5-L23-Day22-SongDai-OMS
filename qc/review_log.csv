@@ -1,0 +1,15 @@
+image,issue,status,reason,reviewer
+d22_wb04.jpg,"R_PENDING: can_review=true trên person child (S3)",confirmed,"Trẻ ngồi trong child_seat S3, giữ can_review=true theo quy tắc bắt buộc với nhãn child.",Hoang Si Khiem
+d22_wb05.jpg,"R_PENDING: can_review=true trên person child (S3)",confirmed,"Trẻ ngồi trong child_seat S3, giữ can_review=true theo quy tắc bắt buộc với nhãn child.",Hoang Si Khiem
+d22_wb08.jpg,"E_POSE_GEOM: điểm 16 (right ankle) của skeleton S5 nằm ngoài khung ảnh (y=640.1 > 640)",fixed,"Đã đánh dấu outside=1 và kẹp tọa độ về trong biên (756.81, 639.00) khớp với kết quả overlap P1.",Hoang Si Khiem
+d22_wb08.jpg,"R_PENDING: can_review=true trên person child (S3)",confirmed,"Trẻ ngồi trong child_seat S3, giữ can_review=true theo quy tắc bắt buộc với nhãn child.",Hoang Si Khiem
+d22_wb11.jpg,"Sai seat map trên bản before: person trái gán S4, person phải gán S3",fixed,"Đối chiếu overlap P1 và seat_map zoe_rear_v1: sửa person trái thành S3, person phải thành S5.",Hoang Si Khiem
+d22_wb12.jpg,"Sai seat map trên bản before: item bên phải gán S3",fixed,"Item nằm ghế phải theo zoe_rear_v1: sửa seat từ S3 thành S5.",Hoang Si Khiem
+d22_wb13.jpg,"Bỏ sót person child trong child_seat bên trái và đảo ngược ghế S3/S5",fixed,"Đối chiếu overlap P2 (Thiên) và kiểm mắt: bổ sung box person (S3, age=child, belt=not_fastened, can_review=true), sửa child_seat thành S3 và item thành S5.",Hoang Si Khiem
+d22_wb14.jpg,"Sai seat map trên bản before: person bên trái gán S5",fixed,"Person ngồi ghế trái theo zoe_rear_v1: sửa seat từ S5 thành S3.",Hoang Si Khiem
+d22_wb15.jpg,"Đảo ghế child_seat bên phải (S3->S5) và gán nhầm trẻ em thành adult, belt=unknown, can_review=false",fixed,"Đối chiếu overlap P1: sửa child_seat thành S5; sửa person S5 thành age=child, belt=not_fastened, can_review=true.",Hoang Si Khiem
+d22_wb16.jpg,"Đảo ngược seat map: item trái gán S5, child_seat phải gán S3",fixed,"Sửa theo zoe_rear_v1: item trái thành S3, child_seat phải thành S5.",Hoang Si Khiem
+d22_wb17.jpg,"R_CHILD_REVIEW_FLAG (thiếu can_review=true) và đảo ngược ghế S3/S5",fixed,"Đối chiếu overlap P1: sửa child_seat + person trái thành S3, bật can_review=true; sửa child_seat phải thành S5.",Hoang Si Khiem
+d22_wb18.jpg,"R_CHILD_REVIEW_FLAG (thiếu can_review=true) và person child trái gán nhầm S5",fixed,"Sửa person child trái từ S5 thành S3 (trùng ghế với child_seat S3) và bật can_review=true.",Hoang Si Khiem
+d22_wb19.jpg,"Đảo ngược seat map: item trái gán S5, person phải gán S3",fixed,"Sửa theo zoe_rear_v1: item trái thành S3, person phải thành S5.",Hoang Si Khiem
+d22_wb20.jpg,"R_CHILD_REVIEW_FLAG (thiếu can_review=true) và đảo ngược ghế S3/S5",fixed,"Sửa child_seat trái thành S3; child_seat và person child phải thành S5 (khớp Pose S5 của P2), bật can_review=true.",Hoang Si Khiem
